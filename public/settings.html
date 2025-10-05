@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="gride-item left_sidebar">
+        <div class="menu_container">
+          <div class="sidebar">
+            <div class="menu-top">
+              <div class="menu-item" onclick="location.href='dashboard.html'">
+                <i class="fas fa-tachometer-alt"></i> Dashboard
+              </div>
+              <div class="menu-item"><i class="fas fa-file"></i> Files</div>
+              <div class="menu-item" onclick="location.href='messages.html'">
+                <i class="fas fa-comments"></i> Messages
+              </div>
+              <div class="menu-item" onclick="location.href='profile.html'">
+                <i class="fas fa-user"></i> Profile
+              </div>
+            </div>
+            <div class="menu-bottom">
+              <div class="menu-item"><i class="fas fa-cog"></i> Settings</div>
+              <div class="menu-item logout" id="logout">
+                <i class="fas fa-sign-out-alt"></i> Log Out
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="center_bar">
+        <div class="profile-section">
+          <!-- Profile Box -->
+          <div class="profilebox-setting profile-box">
+            <div class="profile-icon">
+              <img id="profileImg" src="" alt="" />
+            </div>
+            <div class="profile-name">
+              <p id="user_name"><strong></strong></p>
+            </div>
+          </div>
+
+          <!-- Personal Info Box -->
+          <div class="info-box">
+            <div class="info-header">
+              <span class="info-settings" onclick="location.href='profile.html'"
+                ><strong>Personal Info</strong></span
+              >
+              <span class="setting-active">Settings</span>
+            </div>
+
+            <div class="info-details">
+              <div class="info-labels">
+                <p><strong>Full names</strong></p>
+                <p><strong>Email ID</strong></p>
+                <p><strong>Mobile Number</strong></p>
+              </div>
+              <div class="info-values">
+                <p id="user_name_info"></p>
+                <p id="email_user"></p>
+                <p>+2540707641</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gride-item right_sidebar">
+        <div class="right_container">
+          <div class="right-panel-box">
+            <div class="profile-picture">
+              <div><img id="profileImg1" src="" alt="" /></div>
+              <div class="names">
+                <p id="user_name_Side"><strong></strong></p>
+              </div>
+            </div>
+            <div class="amount-profile-container">
+              <div class="amount-row">
+                <p class="label">Target Amount</p>
+                <p class="value">1000</p>
+              </div>
+            </div>
+            <div class="amount-profile-container">
+              <div class="amount-row">
+                <p class="label">Extra Amount</p>
+                <p class="value">1000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="gride-item right_end_sidebar">
+        <div class="right_container">
+          <div class="amount-profile-container">
+            <div class="amount-row">
+              <p class="label">Extra Amount</p>
+              <p class="value">1000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./logout.js"></script>
+    <script type="module" src="./settings.js"></script>
+  </body>
+</html>

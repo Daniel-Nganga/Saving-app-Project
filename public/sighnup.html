@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member Signup</title>
+    <link rel="stylesheet" href="login-register.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-box">
+        <div class="avatar-section">
+          <div class="avatar">
+            <img
+              src="https://img.icons8.com/ios-filled/100/ffffff/user.png"
+              alt="User Icon"
+            />
+          </div>
+        </div>
+        <div class="form-section">
+          <h2>Create Your Account</h2>
+          <form id="form-register" method="post">
+            <div class="form-control">
+              <input type="text" id="names" placeholder="Full Name" />
+              <span id="name_erro"></span>
+            </div>
+            <div class="form-control">
+              <input type="email" id="email" placeholder="Email" />
+              <span id="email_erro"></span>
+            </div>
+            <div class="form-control">
+              <input type="password" id="password" placeholder="password" />
+              <span id="password_erro"></span>
+            </div>
+
+            <div class="form-control">
+              <input
+                type="password"
+                id="passwordconfirm"
+                placeholder="Repeat Password"
+              />
+              <span id="passwordConfirm_erro"></span>
+            </div>
+            <div class="form-control">
+              <span id="errormessage"></span>
+            </div>
+            <button type="submit" id="formsubmit">SIGN UP</button>
+            <p class="signup">
+              Already have an account? <a href="login.html">Log in</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="register.js"></script>
+  </body>
+</html>

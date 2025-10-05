@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="gride-item left_sidebar">
+        <div class="menu_container">
+          <div class="sidebar">
+            <div class="menu-top">
+              <div class="menu-item">
+                <i class="fas fa-tachometer-alt"></i> Dashboard
+              </div>
+              <div class="menu-item"><i class="fas fa-file"></i> Files</div>
+              <div class="menu-item" onclick="location.href='messages.html'">
+                <i class="fas fa-comments"></i> Messages
+              </div>
+              <div class="menu-item" onclick="location.href='profile.html'">
+                <i class="fas fa-user"></i> Profile
+              </div>
+            </div>
+            <div class="menu-bottom">
+              <div class="menu-item" onclick="location.href='settings.html'">
+                <i class="fas fa-cog"></i> Settings
+              </div>
+              <div class="menu-item logout" id="logout">
+                <i class="fas fa-sign-out-alt"></i> Log Out
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="center_bar">
+        <div class="dashboard">
+          <!-- Top Left: Total Finance -->
+          <div class="card gradient-card">
+            <div class="card-title">Total Finance</div>
+            <div class="card-content">
+              <div>
+                <div class="amount">KSH 10,000</div>
+              </div>
+              <div class="circle-chart" data-percent="75">
+                <svg viewBox="0 0 36 36">
+                  <path
+                    class="bg"
+                    d="M18 2.0845 a 15.9155 15.9155 0 1 1 0 31.831 a 15.9155 15.9155 0 1 1 0 -31.831"
+                  />
+                  <path class="progress" d="" />
+                  <text x="18" y="20.35" class="percentage">75%</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Top Right: Extra Amount -->
+          <div class="card gradient-card">
+            <div class="card-title">Extra Amount</div>
+            <div class="card-content">
+              <div class="amount">KSH 5,000</div>
+            </div>
+          </div>
+
+          <!-- Bottom Left: Last Transaction -->
+          <div class="card blue-card">
+            <div class="card-title">Last transaction Amount</div>
+            <div class="card-content">
+              <div class="date">Monday, 20 May 2025</div>
+            </div>
+          </div>
+
+          <!-- Bottom Right: Your Finance Target -->
+          <!-- Bottom Right: Your Finance Target -->
+          <div class="card blue-card finance-target">
+            <div class="card-title">Your Finance Target</div>
+
+            <div class="chart-container">
+              <div class="circle-chart" data-percent="50">
+                <svg viewBox="0 0 36 36">
+                  <path
+                    class="bg"
+                    d="M18 2.0845 a 15.9155 15.9155 0 1 1 0 31.831 a 15.9155 15.9155 0 1 1 0 -31.831"
+                  />
+                  <path class="progress" d="" />
+                  <text x="18" y="20.35" class="percentage">50%</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="status-list">
+              <div>
+                <div class="dot"></div>
+                <p><strong>Result Achieved</strong></p>
+                <small>Achieved well and smoothly</small>
+              </div>
+              <div>
+                <div class="dot"></div>
+                <p><strong>Result Achieved</strong></p>
+                <small>Waiting in target process</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gride-item right_sidebar">
+        <div class="right_container">
+          <div class="right-panel-box">
+            <div class="profile-picture">
+              <div><img id="profileImg" src="" alt="" /></div>
+              <div class="names">
+                <p id="user_name"><strong></strong></p>
+              </div>
+            </div>
+            <div class="amount-profile-container">
+              <div class="amount-row">
+                <p class="label">Target Amount</p>
+                <p class="value">1000</p>
+              </div>
+            </div>
+            <div class="amount-profile-container">
+              <div class="amount-row">
+                <p class="label">Extra Amount</p>
+                <p class="value">1000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="gride-item right_end_sidebar">
+        <div class="right_container">
+          <div class="amount-profile-container">
+            <div class="amount-row">
+              <p class="label">Extra Amount</p>
+              <p class="value">1000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./logout.js"></script>
+    <script type="module" src="./dashboard.js"></script>
+  </body>
+</html>

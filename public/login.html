@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member Login</title>
+    <link rel="stylesheet" href="login-register.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-box">
+        <div class="avatar-section">
+          <div class="avatar">
+            <img
+              src="https://img.icons8.com/ios-filled/100/ffffff/user.png"
+              alt="User Icon"
+            />
+          </div>
+        </div>
+        <div class="form-section">
+          <h2>Member Login</h2>
+          <form id="formlogin">
+            <div class="form-control">
+              <!--  <input type="email" id="email" placeholder="Email" />  -->
+              <input
+                type="email"
+                name="username"
+                id="email"
+                placeholder="email"
+              />
+              <span id="email_erro"></span>
+            </div>
+            <div class="form-control">
+              <input
+                type="password"
+                id="login_password"
+                placeholder="password"
+              />
+            </div>
+            <div class="form-control">
+              <span id="errormessage"></span>
+            </div>
+            <a href="#" class="forgot">Forgot Password?</a>
+            <button type="submit">LOGIN</button>
+            <p class="signup">
+              Not a Member? <a href="Sighnup.html">Sign up Now?</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="login.js"></script>
+  </body>
+</html>
